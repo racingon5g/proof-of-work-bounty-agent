@@ -1,0 +1,14 @@
+{
+  "network": "Stellar testnet",
+  "horizon": "https://horizon-testnet.stellar.org",
+  "sponsor": "GAV55IZ5NHYNWWL3P4O6JKWZ2YPXOFCFW3MXRORW5CACJFSHR5V4YPFY",
+  "worker": "GCRGB6AVYQNHAHHIEVFW522RRS2NFKV4E2GFEL4ZLV6J3WWCLGA7AX4J",
+  "bountyId": "fari-001",
+  "proofSha256": "e5571329201aae31df7b9074e6653196877dd96f7a30ee11ea3640354910a26f",
+  "transactions": {
+    "postBounty": "6866687e305558c4dfa44feb25dcc4d66cb20a1245a5aa71eb5dcd1e6fec5a20",
+    "submitProof": "189048514507128a3576f152616cb8eb77a75437a7e7a7794fb22384c7cc2cee",
+    "releaseReward": "2e3e2438d672903bbf7453a3286efd60196753468da0a424fb5d66269f1d2c41",
+    "diaryEntry": "6320e16c99dccbc307205999bf2335d25d8138309c792050d23ac7f6f2717598"
+  }
+}
